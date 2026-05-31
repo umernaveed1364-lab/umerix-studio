@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Umerix Studio</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="sidebar-logo">UMERIX</div>
+        <nav>
+            <a href="#" class="nav-item active" data-section="hero">🏠 Hero Section</a>
+            <a href="#" class="nav-item" data-section="services">🛠️ Services</a>
+            <a href="#" class="nav-item" data-section="portfolio">🎨 Portfolio</a>
+            <a href="#" class="nav-item" data-section="about">📖 About</a>
+            <a href="#" class="nav-item" data-section="testimonials">⭐ Testimonials</a>
+            <a href="#" class="nav-item" data-section="blog">📝 Blog</a>
+            <a href="#" class="nav-item" data-section="contact">📞 Contact</a>
+            <a href="#" class="nav-item" data-section="settings">⚙️ Settings</a>
+        </nav>
+        <button class="btn-logout" id="logoutBtn">Logout</button>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <header class="top-bar">
+            <h2 id="pageTitle">Hero Section</h2>
+            <button class="btn-save" id="saveAllBtn">💾 Sab Kuch Save Karein</button>
+        </header>
+
+        <!-- HERO SECTION -->
+        <section class="content-section active" id="hero">
+            <div class="card">
+                <h3>Hero Section Edit Karein</h3>
+                <label>Main Title</label>
+                <input type="text" id="heroTitle" placeholder="Welcome to Umwerix Studio">
+                <label>Subtitle</label>
+                <textarea id="heroSubtitle" placeholder="Creative design studio..."></textarea>
+                <label>Button Text</label>
+                <input type="text" id="heroBtnText" placeholder="Get Started">
+                <label>Background Image URL</label>
+                <input type="text" id="heroImage" placeholder="image url">
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION (Dynamic List) -->
+        <section class="content-section" id="services">
+            <div class="card">
+                <h3>Services <button class="btn-add" onclick="addItem('services')">+ Naya Add Karein</button></h3>
+                <div id="servicesList" class="items-list"></div>
+            </div>
+        </section>
+
+        <!-- PORTFOLIO SECTION -->
+        <section class="content-section" id="portfolio">
+            <div class="card">
+                <h3>Portfolio <button class="btn-add" onclick="addItem('portfolio')">+ Naya Project</button></h3>
+                <div id="portfolioList" class="items-list"></div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="content-section" id="about">
+            <div class="card">
+                <h3>About Section</h3>
+                <label>About Title</label>
+                <input type="text" id="aboutTitle">
+                <label>About Description</label>
+                <textarea id="aboutText" rows="5"></textarea>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+        <section class="content-section" id="testimonials">
+            <div class="card">
+                <h3>Testimonials <button class="btn-add" onclick="addItem('testimonials')">+ Naya Review</button></h3>
+                <div id="testimonialsList" class="items-list"></div>
+            </div>
+        </section>
+
+        <!-- BLOG -->
+        <section class="content-section" id="blog">
+            <div class="card">
+                <h3>Blog Posts <button class="btn-add" onclick="addItem('blog')">+ Naya Post</button></h3>
+                <div id="blogList" class="items-list"></div>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="content-section" id="contact">
+            <div class="card">
+                <h3>Contact Information</h3>
+                <label>Email</label>
+                <input type="email" id="contactEmail">
+                <label>Phone</label>
+                <input type="text" id="contactPhone">
+                <label>Address</label>
+                <input type="text" id="contactAddress">
+            </div>
+        </section>
+
+        <!-- SETTINGS -->
+        <section class="content-section" id="settings">
+            <div class="card">
+                <h3>Website Settings</h3>
+                <label>Logo Text</label>
+                <input type="text" id="logoText">
+                <label>Primary Color</label>
+                <input type="color" id="primaryColor">
+                <label>Facebook</label>
+                <input type="text" id="facebook">
+                <label>Instagram</label>
+                <input type="text" id="instagram">
+                <label>WhatsApp</label>
+                <input type="text" id="whatsapp">
+            </div>
+        </section>
+    </main>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>
